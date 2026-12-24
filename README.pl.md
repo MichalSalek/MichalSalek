@@ -14,8 +14,8 @@ Projektuję, wdrażam i utrzymuję aplikacje webowe: od bazy danych i API po int
 | [one-service-many-languages](https://github.com/MichalSalek/one-service-many-languages/blob/main/README.pl.md) | Ta sama usługa w TypeScripcie i w Go: jeden zestaw testów, obie wersje działające razem, pomiary wydajności |
 | [ecommerce-order-platform](https://github.com/MichalSalek/ecommerce-order-platform/blob/main/README.pl.md) | Backend zamówień sklepu internetowego: NestJS, Kafka, saga, outbox, Kubernetes. Projekt w toku |
 | [ecommerce-agent-ai](https://github.com/MichalSalek/ecommerce-agent-ai) | Asystent zakupowy, który znajduje produkty i dodaje je do koszyka, a aplikacja sprawdza ceny i każdą operację. [Demo](https://ecommerce-agent.michalsalek.com) |
+| [markdown-docs-mcp](https://github.com/MichalSalek/markdown-docs-mcp/blob/main/README.pl.md) | Serwer MCP, przez który agent kodujący przeszukuje dokumentację projektu: o jedną trzecią mniej tokenów w teście na 444 sesjach. Python |
 | [llm-models-chain](https://github.com/MichalSalek/llm-models-chain/blob/main/README.pl.md) | Biblioteka, która po awarii dostawcy modelu językowego przekazuje zapytanie następnemu |
-| [prisma-dto-gen](https://github.com/MichalSalek/prisma-dto-gen) | Typy TypeScript generowane ze schematu Prisma i sprawdzane w CI |
 
 Projekty dla klientów są objęte NDA. W [portfolio](https://michalsalek.com/pl/portfolio) opisuję je bez podawania nazw.
 
